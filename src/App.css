@@ -1,0 +1,94 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body{
+  background: linear-gradient(135deg, #556ba7, #214e68);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.passwordBox{
+  width: 350px;
+  padding: 25px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  box-shadow: 0px 10px 30px rgba(0,0,0,0.3);
+  color: white;
+  height: 380px;
+}
+
+.passwordBox h2{
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.passwordBoxin{
+  display: flex;
+  margin-bottom: 15px;
+}
+
+.passwordBoxin input{
+  flex: 1;
+  padding: 10px;
+  border: none;
+  outline: none;
+  border-radius: 8px 0 0 8px;
+}
+
+.passwordBoxin button{
+  padding: 10px;
+  border: none;
+  background: #00c6ff;
+  color: white;
+  cursor: pointer;
+  border-radius: 0 8px 8px 0;
+  transition: 0.3s;
+}
+
+.passwordBoxin button:hover{
+  background: #0072ff;
+}
+
+.passlength{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.passlength input[type="number"]{
+  width: 60px;
+  padding: 5px;
+  border-radius: 5px;
+  border: none;
+}
+
+.passlength input[type="checkbox"]{
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+.btn{
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(45deg, #b68db8, #b434a3);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover{
+  transform: scale(1.05);
+}
